@@ -1,0 +1,197 @@
+╔══════════════════════════════════════════════════════════════════════════════╗
+║                                                                              ║
+║                    🚗 SIMIT SCRAPER - GUÍA DE INSTALACIÓN 🚗                ║
+║                                                                              ║
+║                Sistema Automático de Consulta de Multas de Tránsito         ║
+║                                                                              ║
+╚══════════════════════════════════════════════════════════════════════════════╝
+
+
+┌──────────────────────────────────────────────────────────────────────────────┐
+│                         📺 PASO 0: VER EL VIDEO TUTORIAL                     │
+└──────────────────────────────────────────────────────────────────────────────┘
+
+    🎬 ANTES DE INICIAR, POR FAVOR VEA EL VIDEO EXPLICATIVO:
+    
+    👉 https://youtu.be/a7qJduR4wlg?feature=shared
+    
+    Este video le mostrará paso a paso cómo instalar y usar el sistema.
+
+
+
+
+┌──────────────────────────────────────────────────────────────────────────────┐
+│                    🔧 PASO 1: INSTALAR PYTHON                                │
+└──────────────────────────────────────────────────────────────────────────────┘
+
+    1. Descargar Python desde: https://www.python.org/downloads/
+    2. Durante la instalación, MARCAR la opción:
+       ☑ "Add Python to PATH"
+    3. Verificar la instalación abriendo CMD o Terminal y ejecutar:
+       
+       python --version
+       
+    4. Debería mostrar algo como: Python 3.11.x
+
+
+
+
+┌──────────────────────────────────────────────────────────────────────────────┐
+│                 📦 PASO 3: INSTALAR DEPENDENCIAS DE PYTHON                   │
+└──────────────────────────────────────────────────────────────────────────────┘
+
+    Abrir CMD (Windows) o Terminal (Linux/Mac) y ejecutar los siguientes 
+    comandos UNO POR UNO:
+
+    ⚡ OPCIÓN UNICA: Instalar todas las dependencias de una vez, copia y pega esto:
+    
+    pip install flask selenium webdriver-manager openpyxl pillow pyautogui
+
+
+┌──────────────────────────────────────────────────────────────────────────────┐
+│                    🚀 PASO 4: EJECUTAR EL PROGRAMA                           │
+└──────────────────────────────────────────────────────────────────────────────┘
+
+    1. Navegar a la carpeta donde guardó el archivo:
+       cd ruta/donde/esta/el/archivo
+
+    2. Ejecutar el programa:
+       python app.py
+
+    3. Abrir su navegador web y visitar:
+        http://127.0.0.1:5000
+
+    4. ¡Listo! Ya puede empezar a consultar placas y cédulas.
+
+
+┌──────────────────────────────────────────────────────────────────────────────┐
+│                         💡 CÓMO USAR EL SISTEMA                              │
+└──────────────────────────────────────────────────────────────────────────────┘
+
+    1. En la página web que se abre, ingrese las placas o cédulas en el 
+       campo de texto (una por línea).
+       
+       Ejemplo:
+       ABC123
+       DEF456
+       1234567890
+
+    2. Haga clic en "Iniciar Consulta"
+
+    3. Acepte el tratamiento de datos personales
+
+    4. Espere mientras el sistema procesa las consultas (puede tomar algunos 
+       minutos dependiendo de la cantidad de placas)
+
+    5. Al finalizar, descargue el archivo Excel con los resultados
+
+
+┌──────────────────────────────────────────────────────────────────────────────┐
+│                    📊 RESULTADOS EN EXCEL                                    │
+└──────────────────────────────────────────────────────────────────────────────┘
+
+    El archivo Excel generado contiene DOS hojas:
+
+    📄 HOJA 1: Resumen Visual
+       - Lista de todas las placas consultadas
+       - Indicador visual de si tiene multas (Sí/No)
+       - Captura de pantalla de cada consulta
+       - Colores: Verde (sin multas) / Rojo (con multas)
+
+    📄 HOJA 2: Datos Detallados
+       - Información completa de cada multa encontrada
+       - Número de comparendo
+       - Tipo de multa
+       - Secretaría
+       - Infracción
+       - Estado
+       - Valores a pagar
+       - Fecha
+
+
+┌──────────────────────────────────────────────────────────────────────────────┐
+│                    ⚠️ SOLUCIÓN DE PROBLEMAS COMUNES                          │
+└──────────────────────────────────────────────────────────────────────────────┘
+
+    ❌ Error: "python no se reconoce como comando"
+       ✅ Solución: Reinicar su equipo"
+
+
+
+    ❌ Error: "chromedriver"
+       ✅ Solución: Actualizar Google Chrome a la última versión
+
+
+
+
+┌──────────────────────────────────────────────────────────────────────────────┐
+│                         📁 ESTRUCTURA DE ARCHIVOS                            │
+└──────────────────────────────────────────────────────────────────────────────┘
+
+    Al ejecutar el programa, se crearán automáticamente las siguientes carpetas:
+
+    📂 capturas/          → Capturas de pantalla de cada consulta
+    📂 reportes_excel/    → Archivos Excel generados con los resultados
+
+
+┌──────────────────────────────────────────────────────────────────────────────┐
+│                    🔒 PRIVACIDAD Y SEGURIDAD                                 │
+└──────────────────────────────────────────────────────────────────────────────┘
+
+    ✓ Todos los datos se procesan localmente en su computadora
+    ✓ No se envían datos a servidores externos (excepto SIMIT oficial)
+    ✓ Las capturas y reportes se guardan solo en su equipo
+    ✓ Cumple con la Ley 1581 de 2012 de Protección de Datos Personales
+
+
+
+
+
+┌──────────────────────────────────────────────────────────────────────────────┐
+│                         📧 SOPORTE Y CONTACTO                                │
+└──────────────────────────────────────────────────────────────────────────────┘
+
+    ¿Tiene preguntas, dudas o necesita ayuda?
+    
+    📩 Contácteme por correo electrónico:
+    
+    ✉️  analistadatos.cucuta@lis.com.co
+    
+    Responderé sus consultas a la brevedad posible.
+
+
+┌──────────────────────────────────────────────────────────────────────────────┐
+│                         🎓 CONSEJOS Y RECOMENDACIONES                        │
+└──────────────────────────────────────────────────────────────────────────────┘
+
+    💡 Evite consultar más de 50 placas a la vez para mejor rendimiento
+    
+    💡 Asegúrese de tener una conexión a internet estable durante el proceso
+    
+    💡 No cierre la ventana del navegador mientras el proceso está en curso
+    
+    💡 Guarde los reportes Excel en una ubicación segura
+    
+    💡 Revise periódicamente las carpetas de capturas y reportes para 
+       liberar espacio en disco
+
+
+┌──────────────────────────────────────────────────────────────────────────────┐
+│                         📝 RESUMEN DE INSTALACIÓN                            │
+└──────────────────────────────────────────────────────────────────────────────┘
+
+    1. ✅ Ver el video tutorial
+    3. ✅ Instalar Chorme Driver
+    4. ✅ Ejecutar: pip install flask selenium openpyxl pillow pyautogui
+    5. ✅ Ejecutar: python app.py
+    6. ✅ Abrir: http://127.0.0.1:5000
+
+
+╔══════════════════════════════════════════════════════════════════════════════╗
+║                                                                              ║
+║                    ¡GRACIAS POR USAR EL COMPA SIMIT! 🎉                      ║
+║                                                                              ║
+║              Desarrollado para facilitar la gestión de multas               ║
+║                  de tránsito de forma rápida y eficiente                    ║
+║                                                                              ║
+╚══════════════════════════════════════════════════════════════════════════════╝
